@@ -1,0 +1,7 @@
+<resources>
+    <color name="brand">#D93025</color>
+    <string name="app_name">تنزيل من يوتيوب</string>
+    <string name="subtitle">الصق رابط الفيديو وحمّله على جهازك</string>
+    <string name="link_hint">https://youtu.be/...</string>
+    <string name="note">يدعم روابط watch وyoutu.be وshorts. استخدمه لتنزيل المحتوى اللي ليك حق فيه.</string>
+</resources>

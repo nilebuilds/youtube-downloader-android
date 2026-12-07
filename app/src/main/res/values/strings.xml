@@ -1,0 +1,21 @@
+<resources>
+    <string name="paste">لصق</string>
+    <string name="download">تنزيل</string>
+    <string name="cancel">إلغاء</string>
+    <string name="quality">الجودة</string>
+    <string name="preparing">جاري التجهيز…</string>
+    <string name="bad_link">الرابط ده مش رابط %1$s. الصق رابط صحيح.</string>
+    <string name="empty_link">الصق الرابط الأول.</string>
+    <string name="saved">اتحفظ في مجلد التنزيلات: %1$s</string>
+    <string name="open_file">فتح الملف</string>
+    <string name="cancelled">اتلغى التنزيل.</string>
+    <string name="failed">فشل التنزيل: %1$s</string>
+    <string name="need_login">الفيديو ده مش عام (محتاج تسجيل دخول). التطبيق بينزّل الروابط العامة بس.</string>
+    <string name="bot_check">يوتيوب طلب التأكد إنك مش روبوت لما حاولنا نقرا الفيديو. جرّب تاني بعد شوية أو من شبكة تانية.</string>
+    <string name="no_net">مفيش اتصال بالإنترنت.</string>
+    <string name="engine_failed">تعذّر تشغيل محرك التنزيل: %1$s</string>
+    <string name="updating">جاري تحديث محرك التنزيل…</string>
+    <string name="updated">محرك التنزيل: %1$s</string>
+    <string name="progress_fmt">%1$d%%  •  باقي %2$s</string>
+    <string name="storage_perm">محتاج إذن التخزين عشان يحفظ الفيديو.</string>
+</resources>

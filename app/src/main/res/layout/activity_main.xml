@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:layoutDirection="rtl" android:fillViewport="true">
+  <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+      android:orientation="vertical" android:padding="20dp" android:layoutDirection="rtl">
+
+    <TextView android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="26sp" android:textStyle="bold" android:textColor="@color/ink"
+        android:textAlignment="viewStart" android:layout_marginTop="12dp"/>
+    <TextView android:id="@+id/subtitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="15sp" android:textColor="@color/muted" android:textAlignment="viewStart"
+        android:layout_marginTop="4dp" android:layout_marginBottom="24dp"/>
+
+    <EditText android:id="@+id/link" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="@string/link_hint" android:inputType="textUri" android:textDirection="ltr"
+        android:gravity="start|center_vertical" android:minHeight="52dp" android:maxLines="3"/>
+
+    <Button android:id="@+id/paste" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="@string/paste" style="?android:attr/buttonBarButtonStyle"
+        android:textColor="@color/brand" android:layout_gravity="start"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="@string/quality" android:textColor="@color/ink" android:textStyle="bold"
+        android:layout_marginTop="8dp"/>
+    <Spinner android:id="@+id/quality" android:layout_width="match_parent" android:layout_height="52dp"/>
+
+    <Button android:id="@+id/download" android:layout_width="match_parent" android:layout_height="56dp"
+        android:text="@string/download" android:textSize="18sp" android:textColor="#FFFFFF"
+        android:backgroundTint="@color/brand" android:layout_marginTop="20dp"/>
+    <Button android:id="@+id/cancel" android:layout_width="match_parent" android:layout_height="48dp"
+        android:text="@string/cancel" android:visibility="gone" android:layout_marginTop="8dp"
+        style="?android:attr/buttonBarButtonStyle" android:textColor="@color/brand"/>
+
+    <ProgressBar android:id="@+id/bar" style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:max="100" android:visibility="gone" android:layout_marginTop="20dp"
+        android:progressTint="@color/brand"/>
+    <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="15sp" android:textColor="@color/ink" android:textAlignment="viewStart"
+        android:layout_marginTop="12dp"/>
+    <Button android:id="@+id/open" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="@string/open_file" android:visibility="gone" android:layout_gravity="start"
+        style="?android:attr/buttonBarButtonStyle" android:textColor="@color/brand"/>
+
+    <TextView android:id="@+id/note" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="13sp" android:textColor="@color/muted" android:textAlignment="viewStart"
+        android:layout_marginTop="28dp"/>
+  </LinearLayout>
+</ScrollView>
