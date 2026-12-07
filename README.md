@@ -24,14 +24,15 @@ A small Android app that downloads public YouTube videos to your phone. Paste a 
 
 ## التثبيت
 
-1. نزّل الـ APK من صفحة [Releases](../../releases).
+1. نزّل الـ APK من صفحة [Releases](https://github.com/nilebuilds/youtube-downloader-android/releases/latest).
 2. افتح الملف، ولو النظام سأل اسمح بالتثبيت من مصدر غير معروف.
 3. يعمل على أندرويد 7.0 (API 24) وأحدث، لمعمارية `arm64-v8a` فقط.
-4. أول تشغيل محتاج إنترنت: التطبيق بينزّل محرك التنزيل (yt-dlp) مرة واحدة.
+4. النسخة الجاهزة في Releases هي 1.1.0، والمصدر في المستودع ده هو شجرة 1.0.0.
+5. أول تشغيل محتاج إنترنت: التطبيق بينزّل محرك التنزيل (yt-dlp) مرة واحدة.
 
 ## Install
 
-Get the APK from [Releases](../../releases) and open it. Android 7.0 (API 24) or newer, `arm64-v8a` only. The first launch needs a connection, because the app fetches the download engine (yt-dlp) once.
+Get the APK from [Releases](https://github.com/nilebuilds/youtube-downloader-android/releases/latest) and open it. Android 7.0 (API 24) or newer, `arm64-v8a` only. The first launch needs a connection, because the app fetches the download engine (yt-dlp) once.
 
 ## البناء من المصدر · Build from source
 
